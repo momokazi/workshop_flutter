@@ -7,8 +7,7 @@ class ApiService {
 
   // CHANGE THIS to your laptop's IP if using physical device
   // Android Emulator uses 10.0.2.2 to access host localhost
-  final String baseUrl = 'Your Laptop IP Address:3000';
-
+  final String baseUrl = 'http://192.168.9.107:3000';
   // GET: Fetch all files
   Future<List<FileModel>> getFiles() async {
     try {
